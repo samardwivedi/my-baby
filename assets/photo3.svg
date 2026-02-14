@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="g3" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff3f8"/>
+      <stop offset="1" stop-color="#fff7fb"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g3)"/>
+  <path d="M120 420 C200 200, 600 200, 680 420 L680 480 L120 480 Z" fill="#fff1f6"/>
+  <text x="50%" y="88%" font-family="Playfair Display, serif" font-size="36" fill="#6b4a57" text-anchor="middle">Sweet moments</text>
+</svg>
